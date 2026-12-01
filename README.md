@@ -15,6 +15,8 @@ Production-grade open-source systems built with empirical benchmarks, clean arch
 
 | System | Tech Stack | Architectural Mechanics | Key Impact & Benchmarks | Repository |
 | :--- | :--- | :--- | :--- | :---: |
+| **InvoiceScannerKit** | `Flutter` • `C# .NET 11` • `SQLite` | Field OCR Invoice & ERP Sync Pipeline | 6/6 tests pass, SHA-256 duplicate guard, CSV/ERP sync | [ai-invoice-scanner-kit](https://github.com/mzulfaas/ai-invoice-scanner-kit) |
+| **PriceWatchKit** | `Flutter` • `Python 3` • `0-Dep` | Cross-Retailer Price Tracker & Poller | 4/4 tests pass, GTIN/MPN match, delta-cache polling | [price-watch-kit](https://github.com/mzulfaas/price-watch-kit) |
 | **EventCommerceKit** | `Flutter` • `C# .NET 11` • `SQLite` | Event Ticketing, Merch & Affiliate Commerce | 11/11 tests pass, 6s express checkout, QR door scanner | [event-commerce-kit](https://github.com/mzulfaas/event-commerce-kit) |
 | **CatalogKit** | `Flutter` • `C# ASP.NET Core` • `SQLite` | **Mobile Commerce Reference Architecture**. Responsive Material 3 catalog with resilient offline fallback cache, CartProvider state, and atomic stock-deduction REST API. | **10/10 automated tests passing**<br>Cross-platform mobile + API | [flutter-aspnet-catalog-kit](https://github.com/mzulfaas/flutter-aspnet-catalog-kit) |
 | **crawl-cost-optimizer** | `Python 3` • `SQLite WAL` • `RFC 9110` | **Scraping Infrastructure Cost Optimizer**. Implements HTTP 304 conditional validation (`ETag`/`If-Modified-Since`), semantic DOM noise sanitization, and Bayesian adaptive backoff. | **-80.6% proxy bandwidth reduction**<br>**3.27x latency speedup** | [crawl-cost-optimizer](https://github.com/mzulfaas/crawl-cost-optimizer) |
@@ -47,3 +49,5 @@ Production-grade open-source systems built with empirical benchmarks, clean arch
 * **LinkedIn**: [linkedin.com/in/mzulfaas](https://www.linkedin.com/in/mzulfaas)
 * **GitHub**: [github.com/mzulfaas](https://github.com/mzulfaas)
 * **Open for**: Remote software contracts, Flutter mobile app builds, and C# ASP.NET backend integration.
+• **Gumroad Storefront (Kits & Datasets):** [mzulfaas.gumroad.com](https://mzulfaas.gumroad.com)
+• **Amazon Kindle Book:** [Production Web Scraping & Resilient Data Pipelines](https://www.amazon.com/dp/B0HSQJFPGZ)
